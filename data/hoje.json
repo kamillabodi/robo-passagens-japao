@@ -1,36 +1,27 @@
 {
  "buscas": [
   {
-   "quando": "2026-12-01 04:57",
+   "quando": "2026-12-02 04:55",
    "rota": "Osaka→Tóquio",
    "ida": "2027-10-09",
-   "volta": "2027-11-01",
-   "dias": 23,
+   "volta": "2027-10-31",
+   "dias": 22,
    "menor_preco": null,
    "top": [],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
    "status": "datas ainda não liberadas",
    "alerta": false
   },
   {
-   "quando": "2026-12-01 04:57",
+   "quando": "2026-12-02 04:55",
    "rota": "Só ida GRU→Osaka",
    "ida": "2027-10-09",
    "volta": "",
    "dias": "",
-   "menor_preco": 11449,
+   "menor_preco": 11721,
    "top": [
     {
-     "preco": 11449,
-     "cias": [
-      "ANA",
-      "ITA"
-     ],
-     "trajeto": "GRU > FCO > HND > KIX",
-     "duracao_h": 36.8
-    },
-    {
-     "preco": 11684,
+     "preco": 11721,
      "cias": [
       "Qatar Airways"
      ],
@@ -38,251 +29,29 @@
      "duracao_h": 27.5
     },
     {
-     "preco": 11684,
+     "preco": 11721,
      "cias": [
       "Qatar Airways"
      ],
      "trajeto": "GRU > DOH > KIX",
      "duracao_h": 32.9
+    },
+    {
+     "preco": 11868,
+     "cias": [
+      "JAL",
+      "LATAM"
+     ],
+     "trajeto": "GRU > JFK > HND > KIX",
+     "duracao_h": 34.8
     }
    ],
    "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDS0lYQAFAAUgBcAGYAQI&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-01 09:58",
-   "rota": "Só ida GRU→Osaka",
-   "ida": "2027-10-10",
-   "volta": "",
-   "dias": "",
-   "menor_preco": 9990,
-   "top": [
-    {
-     "preco": 9990,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > LAX > KIX",
-     "duracao_h": 31.5
-    },
-    {
-     "preco": 11684,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 27.5
-    },
-    {
-     "preco": 11684,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 32.9
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYQAFAAUgBcAGYAQI&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-01 09:58",
-   "rota": "Só ida GRU→Tóquio",
-   "ida": "2027-10-10",
-   "volta": "",
-   "dias": "",
-   "menor_preco": 9876,
-   "top": [
-    {
-     "preco": 9876,
-     "cias": [
-      "Iberia"
-     ],
-     "trajeto": "GRU > MAD > NRT",
-     "duracao_h": 35.1
-    },
-    {
-     "preco": 10002,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > LAX > NRT",
-     "duracao_h": 29.3
-    },
-    {
-     "preco": 10066,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > LAX > KIX > HND",
-     "duracao_h": 45.0
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUQAFAAUgBcAGYAQI&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-01 16:36",
-   "rota": "Só ida GRU→Osaka",
-   "ida": "2027-10-11",
-   "volta": "",
-   "dias": "",
-   "menor_preco": 11768,
-   "top": [
-    {
-     "preco": 11768,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > JFK > HND > KIX",
-     "duracao_h": 34.8
-    },
-    {
-     "preco": 12885,
-     "cias": [
-      "Ethiopian",
-      "THAI"
-     ],
-     "trajeto": "GRU > ADD > BKK > KIX",
-     "duracao_h": 41.8
-    },
-    {
-     "preco": 14211,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 27.5
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTExagcIARIDR1JVcgcIARIDS0lYQAFAAUgBcAGYAQI&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-01 16:36",
-   "rota": "Só ida GRU→Tóquio",
-   "ida": "2027-10-11",
-   "volta": "",
-   "dias": "",
-   "menor_preco": 10929,
-   "top": [
-    {
-     "preco": 10929,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > HND",
-     "duracao_h": 25.4
-    },
-    {
-     "preco": 10929,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > NRT",
-     "duracao_h": 28.4
-    },
-    {
-     "preco": 11613,
-     "cias": [
-      "ANA",
-      "Ethiopian"
-     ],
-     "trajeto": "GRU > ADD > BKK > HND",
-     "duracao_h": 32.5
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTExagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUQAFAAUgBcAGYAQI&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-01 21:24",
-   "rota": "Só ida GRU→Osaka",
-   "ida": "2027-10-12",
-   "volta": "",
-   "dias": "",
-   "menor_preco": 10929,
-   "top": [
-    {
-     "preco": 10929,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 32.9
-    },
-    {
-     "preco": 11545,
-     "cias": [
-      "LATAM",
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > JNB > DOH > KIX",
-     "duracao_h": 30.9
-    },
-    {
-     "preco": 11780,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > JFK > HND > KIX",
-     "duracao_h": 34.8
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDS0lYQAFAAUgBcAGYAQI&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-01 21:24",
-   "rota": "Só ida GRU→Tóquio",
-   "ida": "2027-10-12",
-   "volta": "",
-   "dias": "",
-   "menor_preco": 10078,
-   "top": [
-    {
-     "preco": 10078,
-     "cias": [
-      "American"
-     ],
-     "trajeto": "GRU > DFW > HND",
-     "duracao_h": 27.1
-    },
-    {
-     "preco": 10078,
-     "cias": [
-      "American",
-      "JAL"
-     ],
-     "trajeto": "GRU > DFW > HND",
-     "duracao_h": 28.1
-    },
-    {
-     "preco": 10078,
-     "cias": [
-      "American"
-     ],
-     "trajeto": "GRU > DFW > NRT",
-     "duracao_h": 27.8
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUQAFAAUgBcAGYAQI&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
   }
  ],
  "alerta_min": null,
  "modo": "só ida (volta ainda não à venda)",
- "cota_restante": 90
+ "cota_restante": 87
 }
