@@ -73,9 +73,83 @@
    "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
+  },
+  {
+   "quando": "2026-12-06 08:38",
+   "rota": "Osaka→Tóquio",
+   "ida": "2027-10-10",
+   "volta": "2027-10-31",
+   "dias": 21,
+   "menor_preco": 18797,
+   "top": [
+    {
+     "preco": 18797,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18797,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18797,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  },
+  {
+   "quando": "2026-12-06 08:38",
+   "rota": "Tóquio ida e volta",
+   "ida": "2027-10-10",
+   "volta": "2027-10-31",
+   "dias": 21,
+   "menor_preco": 18689,
+   "top": [
+    {
+     "preco": 18689,
+     "cias": [
+      "Emirates"
+     ],
+     "trajeto": "GRU > DXB > NRT",
+     "duracao_h": 47.9
+    },
+    {
+     "preco": 18868,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > NRT",
+     "duracao_h": 29.3
+    },
+    {
+     "preco": 18868,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > NRT",
+     "duracao_h": 30.2
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
   }
  ],
  "alerta_min": null,
  "modo": "ida e volta",
- "cota_restante": 55
+ "cota_restante": 54
 }
