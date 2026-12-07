@@ -1,306 +1,56 @@
 {
  "buscas": [
   {
-   "quando": "2026-12-06 03:46",
+   "quando": "2026-12-07 04:03",
    "rota": "Osaka→Tóquio",
    "ida": "2027-10-09",
-   "volta": "2027-10-31",
-   "dias": 22,
-   "menor_preco": 18797,
-   "top": [
-    {
-     "preco": 18797,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    },
-    {
-     "preco": 18797,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    },
-    {
-     "preco": 18797,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
-   "status": "ok",
+   "volta": "2027-11-01",
+   "dias": 23,
+   "menor_preco": null,
+   "top": [],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "datas ainda não liberadas",
    "alerta": false
   },
   {
-   "quando": "2026-12-06 03:46",
+   "quando": "2026-12-07 04:03",
    "rota": "Tóquio ida e volta",
    "ida": "2027-10-09",
-   "volta": "2027-10-31",
-   "dias": 22,
-   "menor_preco": 18689,
+   "volta": "2027-11-01",
+   "dias": 23,
+   "menor_preco": 17921,
    "top": [
     {
-     "preco": 18689,
+     "preco": 17921,
      "cias": [
-      "Emirates"
+      "Qatar Airways"
      ],
-     "trajeto": "GRU > DXB > NRT",
-     "duracao_h": 47.9
+     "trajeto": "GRU > DOH > HND",
+     "duracao_h": 34.0
     },
     {
-     "preco": 18814,
+     "preco": 17936,
      "cias": [
-      "Air Canada"
+      "Qatar Airways"
      ],
-     "trajeto": "GRU > YUL > NRT",
-     "duracao_h": 30.4
+     "trajeto": "GRU > DOH > NRT",
+     "duracao_h": 29.2
     },
     {
-     "preco": 18868,
+     "preco": 17936,
      "cias": [
-      "Air Canada"
+      "Qatar Airways"
      ],
-     "trajeto": "GRU > YYZ > NRT",
-     "duracao_h": 30.2
+     "trajeto": "GRU > DOH > NRT",
+     "duracao_h": 28.4
     }
    ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-06 08:38",
-   "rota": "Osaka→Tóquio",
-   "ida": "2027-10-10",
-   "volta": "2027-10-31",
-   "dias": 21,
-   "menor_preco": 18797,
-   "top": [
-    {
-     "preco": 18797,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    },
-    {
-     "preco": 18797,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    },
-    {
-     "preco": 18797,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-06 08:38",
-   "rota": "Tóquio ida e volta",
-   "ida": "2027-10-10",
-   "volta": "2027-10-31",
-   "dias": 21,
-   "menor_preco": 18689,
-   "top": [
-    {
-     "preco": 18689,
-     "cias": [
-      "Emirates"
-     ],
-     "trajeto": "GRU > DXB > NRT",
-     "duracao_h": 47.9
-    },
-    {
-     "preco": 18868,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > NRT",
-     "duracao_h": 29.3
-    },
-    {
-     "preco": 18868,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > NRT",
-     "duracao_h": 30.2
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-06 15:29",
-   "rota": "Osaka→Tóquio",
-   "ida": "2027-10-11",
-   "volta": "2027-10-31",
-   "dias": 20,
-   "menor_preco": 18228,
-   "top": [
-    {
-     "preco": 18228,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > KIX",
-     "duracao_h": 30.8
-    },
-    {
-     "preco": 29363,
-     "cias": [
-      "Air France"
-     ],
-     "trajeto": "GRU > CDG > KIX",
-     "duracao_h": 25.8
-    },
-    {
-     "preco": 35126,
-     "cias": [
-      "United"
-     ],
-     "trajeto": "GRU > IAH > SFO > KIX",
-     "duracao_h": 29.0
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTExagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-06 15:29",
-   "rota": "Tóquio ida e volta",
-   "ida": "2027-10-11",
-   "volta": "2027-10-31",
-   "dias": 20,
-   "menor_preco": 18175,
-   "top": [
-    {
-     "preco": 18175,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YUL > YVR > NRT",
-     "duracao_h": 29.9
-    },
-    {
-     "preco": 18175,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YUL > NRT",
-     "duracao_h": 30.4
-    },
-    {
-     "preco": 18228,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > NRT",
-     "duracao_h": 29.3
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTExagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-06 20:28",
-   "rota": "Osaka→Tóquio",
-   "ida": "2027-10-12",
-   "volta": "2027-10-31",
-   "dias": 19,
-   "menor_preco": 18228,
-   "top": [
-    {
-     "preco": 18228,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    },
-    {
-     "preco": 18228,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    },
-    {
-     "preco": 18228,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-06 20:28",
-   "rota": "Hiroshima→Tóquio",
-   "ida": "2027-10-09",
-   "volta": "2027-10-31",
-   "dias": 22,
-   "menor_preco": 20091,
-   "top": [
-    {
-     "preco": 20091,
-     "cias": [
-      "ANA",
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > HND > HIJ",
-     "duracao_h": 34.1
-    },
-    {
-     "preco": 23070,
-     "cias": [
-      "ANA",
-      "United"
-     ],
-     "trajeto": "GRU > EWR > HND > HIJ",
-     "duracao_h": 31.4
-    },
-    {
-     "preco": 43473,
-     "cias": [
-      "ANA",
-      "Lufthansa"
-     ],
-     "trajeto": "GRU > FRA > HND > HIJ",
-     "duracao_h": 29.8
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDSElKGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
   }
  ],
  "alerta_min": null,
  "modo": "ida e volta",
- "cota_restante": 49
+ "cota_restante": 47
 }

@@ -1,0 +1,56 @@
+{
+ "buscas": [
+  {
+   "quando": "2026-12-07 04:03",
+   "rota": "Osaka→Tóquio",
+   "ida": "2027-10-09",
+   "volta": "2027-11-01",
+   "dias": 23,
+   "menor_preco": null,
+   "top": [],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "datas ainda não liberadas",
+   "alerta": false
+  },
+  {
+   "quando": "2026-12-07 04:03",
+   "rota": "Tóquio ida e volta",
+   "ida": "2027-10-09",
+   "volta": "2027-11-01",
+   "dias": 23,
+   "menor_preco": 17921,
+   "top": [
+    {
+     "preco": 17921,
+     "cias": [
+      "Qatar Airways"
+     ],
+     "trajeto": "GRU > DOH > HND",
+     "duracao_h": 34.0
+    },
+    {
+     "preco": 17936,
+     "cias": [
+      "Qatar Airways"
+     ],
+     "trajeto": "GRU > DOH > NRT",
+     "duracao_h": 29.2
+    },
+    {
+     "preco": 17936,
+     "cias": [
+      "Qatar Airways"
+     ],
+     "trajeto": "GRU > DOH > NRT",
+     "duracao_h": 28.4
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  }
+ ],
+ "alerta_min": null,
+ "modo": "ida e volta",
+ "cota_restante": 47
+}
