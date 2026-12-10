@@ -1,0 +1,56 @@
+{
+ "buscas": [
+  {
+   "quando": "2026-12-10 04:25",
+   "rota": "Osaka→Tóquio",
+   "ida": "2027-10-09",
+   "volta": "2027-10-31",
+   "dias": 22,
+   "menor_preco": 18789,
+   "top": [
+    {
+     "preco": 18789,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18789,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18789,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  },
+  {
+   "quando": "2026-12-10 04:25",
+   "rota": "Tóquio ida e volta",
+   "ida": "2027-10-09",
+   "volta": "2027-10-31",
+   "dias": 22,
+   "menor_preco": null,
+   "top": [],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+   "status": "datas ainda não liberadas",
+   "alerta": false
+  }
+ ],
+ "alerta_min": null,
+ "modo": "ida e volta",
+ "cota_restante": 248
+}
