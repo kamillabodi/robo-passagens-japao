@@ -1,98 +1,15 @@
 {
  "buscas": [
   {
-   "quando": "2026-12-13 06:49",
-   "rota": "Osaka→Tóquio",
-   "ida": "2027-10-10",
-   "volta": "2027-11-01",
-   "dias": 22,
-   "menor_preco": 18095,
-   "top": [
-    {
-     "preco": 18095,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 27.5
-    },
-    {
-     "preco": 18095,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 32.9
-    },
-    {
-     "preco": 18112,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > LAX > KIX",
-     "duracao_h": 31.5
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-13 06:49",
-   "rota": "Tóquio ida e volta",
-   "ida": "2027-10-10",
-   "volta": "2027-11-01",
-   "dias": 22,
-   "menor_preco": 17314,
-   "top": [
-    {
-     "preco": 17314,
-     "cias": [
-      "Iberia"
-     ],
-     "trajeto": "GRU > MAD > NRT",
-     "duracao_h": 35.1
-    },
-    {
-     "preco": 18095,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > NRT",
-     "duracao_h": 28.4
-    },
-    {
-     "preco": 18095,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > NRT",
-     "duracao_h": 29.2
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-13 23:13",
+   "quando": "2026-12-14 20:34",
    "rota": "Osaka→Tóquio",
    "ida": "2027-10-12",
-   "volta": "2027-11-01",
-   "dias": 20,
-   "menor_preco": 17497,
+   "volta": "2027-10-31",
+   "dias": 19,
+   "menor_preco": 18384,
    "top": [
     {
-     "preco": 17497,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 32.9
-    },
-    {
-     "preco": 17849,
+     "preco": 18384,
      "cias": [
       "Air Canada"
      ],
@@ -100,7 +17,15 @@
      "duracao_h": 30.8
     },
     {
-     "preco": 17849,
+     "preco": 18384,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18384,
      "cias": [
       "Air Canada"
      ],
@@ -108,52 +33,49 @@
      "duracao_h": 30.8
     }
    ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
   },
   {
-   "quando": "2026-12-13 23:13",
-   "rota": "Hiroshima→Tóquio",
-   "ida": "2027-10-09",
-   "volta": "2027-11-01",
-   "dias": 23,
-   "menor_preco": 20109,
+   "quando": "2026-12-14 20:34",
+   "rota": "Tóquio ida e volta",
+   "ida": "2027-10-12",
+   "volta": "2027-10-31",
+   "dias": 19,
+   "menor_preco": 18384,
    "top": [
     {
-     "preco": 20109,
+     "preco": 18384,
      "cias": [
-      "ANA",
-      "United"
-     ],
-     "trajeto": "GRU > EWR > HND > HIJ",
-     "duracao_h": 31.4
-    },
-    {
-     "preco": 20876,
-     "cias": [
-      "ANA",
       "Air Canada"
      ],
-     "trajeto": "GRU > YYZ > HND > HIJ",
-     "duracao_h": 34.1
+     "trajeto": "GRU > YYZ > YVR > NRT",
+     "duracao_h": 29.3
     },
     {
-     "preco": 40696,
+     "preco": 18384,
      "cias": [
-      "ANA",
-      "Lufthansa"
+      "Air Canada"
      ],
-     "trajeto": "GRU > FRA > HND > HIJ",
-     "duracao_h": 29.8
+     "trajeto": "GRU > YYZ > NRT",
+     "duracao_h": 30.2
+    },
+    {
+     "preco": 18384,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > NRT",
+     "duracao_h": 29.3
     }
    ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDSElKGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
   }
  ],
  "alerta_min": null,
  "modo": "ida e volta",
- "cota_restante": 236
+ "cota_restante": 235
 }
