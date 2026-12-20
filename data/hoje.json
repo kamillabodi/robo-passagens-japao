@@ -73,6 +73,80 @@
    "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
+  },
+  {
+   "quando": "2026-12-20 17:48",
+   "rota": "Osaka→Tóquio",
+   "ida": "2027-10-11",
+   "volta": "2027-10-31",
+   "dias": 20,
+   "menor_preco": 18208,
+   "top": [
+    {
+     "preco": 18208,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 19838,
+     "cias": [
+      "United"
+     ],
+     "trajeto": "GRU > IAH > SFO > KIX",
+     "duracao_h": 29.0
+    },
+    {
+     "preco": 19838,
+     "cias": [
+      "United"
+     ],
+     "trajeto": "GRU > ORD > LAX > KIX",
+     "duracao_h": 32.5
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTExagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  },
+  {
+   "quando": "2026-12-20 17:48",
+   "rota": "Tóquio ida e volta",
+   "ida": "2027-10-11",
+   "volta": "2027-10-31",
+   "dias": 20,
+   "menor_preco": 18155,
+   "top": [
+    {
+     "preco": 18155,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YUL > NRT",
+     "duracao_h": 30.4
+    },
+    {
+     "preco": 18155,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YUL > YVR > NRT",
+     "duracao_h": 29.9
+    },
+    {
+     "preco": 18208,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > NRT",
+     "duracao_h": 29.3
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTExagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
   }
  ],
  "alerta_min": null,
