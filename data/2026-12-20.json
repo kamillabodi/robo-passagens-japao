@@ -147,9 +147,86 @@
    "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTExagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
+  },
+  {
+   "quando": "2026-12-20 22:37",
+   "rota": "Osaka→Tóquio",
+   "ida": "2027-10-12",
+   "volta": "2027-10-31",
+   "dias": 19,
+   "menor_preco": 18208,
+   "top": [
+    {
+     "preco": 18208,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18208,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18208,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  },
+  {
+   "quando": "2026-12-20 22:37",
+   "rota": "Hiroshima→Tóquio",
+   "ida": "2027-10-09",
+   "volta": "2027-10-31",
+   "dias": 22,
+   "menor_preco": 19903,
+   "top": [
+    {
+     "preco": 19903,
+     "cias": [
+      "ANA",
+      "United"
+     ],
+     "trajeto": "GRU > ORD > HND > HIJ",
+     "duracao_h": 33.3
+    },
+    {
+     "preco": 19903,
+     "cias": [
+      "ANA",
+      "United"
+     ],
+     "trajeto": "GRU > ORD > NRT > HIJ",
+     "duracao_h": 33.3
+    },
+    {
+     "preco": 19918,
+     "cias": [
+      "ANA",
+      "United"
+     ],
+     "trajeto": "GRU > EWR > HND > HIJ",
+     "duracao_h": 31.4
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTA5agcIARIDR1JVcgcIARIDSElKGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
   }
  ],
  "alerta_min": null,
  "modo": "ida e volta",
- "cota_restante": 208
+ "cota_restante": 204
 }
