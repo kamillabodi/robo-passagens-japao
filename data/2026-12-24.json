@@ -1,0 +1,81 @@
+{
+ "buscas": [
+  {
+   "quando": "2026-12-24 09:50",
+   "rota": "Osaka→Tóquio",
+   "ida": "2027-10-10",
+   "volta": "2027-10-31",
+   "dias": 21,
+   "menor_preco": 18656,
+   "top": [
+    {
+     "preco": 18656,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18656,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    },
+    {
+     "preco": 18656,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YVR > KIX",
+     "duracao_h": 30.8
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  },
+  {
+   "quando": "2026-12-24 09:50",
+   "rota": "Tóquio ida e volta",
+   "ida": "2027-10-10",
+   "volta": "2027-10-31",
+   "dias": 21,
+   "menor_preco": 18656,
+   "top": [
+    {
+     "preco": 18656,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > NRT",
+     "duracao_h": 30.2
+    },
+    {
+     "preco": 18692,
+     "cias": [
+      "Air Canada"
+     ],
+     "trajeto": "GRU > YYZ > YUL > NRT",
+     "duracao_h": 29.8
+    },
+    {
+     "preco": 18911,
+     "cias": [
+      "Qatar Airways"
+     ],
+     "trajeto": "GRU > DOH > HND",
+     "duracao_h": 25.4
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  }
+ ],
+ "alerta_min": null,
+ "modo": "ida e volta",
+ "cota_restante": 187
+}
