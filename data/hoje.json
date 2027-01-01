@@ -1,15 +1,15 @@
 {
  "buscas": [
   {
-   "quando": "2026-12-31 10:31",
+   "quando": "2027-01-01 10:59",
    "rota": "Osaka→Tóquio",
    "ida": "2027-10-10",
    "volta": "2027-11-01",
    "dias": 22,
-   "menor_preco": 17582,
+   "menor_preco": 17583,
    "top": [
     {
-     "preco": 17582,
+     "preco": 17583,
      "cias": [
       "Qatar Airways"
      ],
@@ -17,7 +17,7 @@
      "duracao_h": 32.9
     },
     {
-     "preco": 17894,
+     "preco": 17895,
      "cias": [
       "JAL",
       "LATAM"
@@ -26,12 +26,12 @@
      "duracao_h": 31.2
     },
     {
-     "preco": 18273,
+     "preco": 18468,
      "cias": [
-      "Air Canada"
+      "Qatar Airways"
      ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
+     "trajeto": "GRU > DOH > KIX",
+     "duracao_h": 27.5
     }
    ],
    "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
@@ -39,15 +39,15 @@
    "alerta": false
   },
   {
-   "quando": "2026-12-31 10:31",
+   "quando": "2027-01-01 10:59",
    "rota": "Tóquio ida e volta",
    "ida": "2027-10-10",
    "volta": "2027-11-01",
    "dias": 22,
-   "menor_preco": 17582,
+   "menor_preco": 17583,
    "top": [
     {
-     "preco": 17582,
+     "preco": 17583,
      "cias": [
       "Qatar Airways"
      ],
@@ -64,97 +64,20 @@
      "duracao_h": 37.7
     },
     {
-     "preco": 18273,
+     "preco": 19281,
      "cias": [
-      "Air Canada"
+      "Qatar Airways"
      ],
-     "trajeto": "GRU > YYZ > HND",
-     "duracao_h": 30.1
+     "trajeto": "GRU > DOH > NRT",
+     "duracao_h": 28.4
     }
    ],
    "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-31 19:52",
-   "rota": "Osaka→Tóquio",
-   "ida": "2027-10-12",
-   "volta": "2027-11-01",
-   "dias": 20,
-   "menor_preco": 16963,
-   "top": [
-    {
-     "preco": 16963,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > LAX > KIX",
-     "duracao_h": 31.2
-    },
-    {
-     "preco": 17287,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 32.9
-    },
-    {
-     "preco": 17685,
-     "cias": [
-      "Air Canada"
-     ],
-     "trajeto": "GRU > YYZ > YVR > KIX",
-     "duracao_h": 30.8
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2026-12-31 19:52",
-   "rota": "Tóquio ida e volta",
-   "ida": "2027-10-12",
-   "volta": "2027-11-01",
-   "dias": 20,
-   "menor_preco": 17287,
-   "top": [
-    {
-     "preco": 17287,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > HND",
-     "duracao_h": 34.0
-    },
-    {
-     "preco": 17596,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > LAX > HND",
-     "duracao_h": 29.8
-    },
-    {
-     "preco": 17596,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > SCL > JFK > HND",
-     "duracao_h": 36.2
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
   }
  ],
  "alerta_min": null,
  "modo": "ida e volta",
- "cota_restante": 148
+ "cota_restante": 147
 }
