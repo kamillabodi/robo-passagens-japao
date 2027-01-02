@@ -1,15 +1,15 @@
 {
  "buscas": [
   {
-   "quando": "2027-01-01 10:59",
+   "quando": "2027-01-02 09:40",
    "rota": "Osaka→Tóquio",
    "ida": "2027-10-10",
-   "volta": "2027-11-01",
-   "dias": 22,
-   "menor_preco": 17583,
+   "volta": "2027-10-31",
+   "dias": 21,
+   "menor_preco": 18973,
    "top": [
     {
-     "preco": 17583,
+     "preco": 18973,
      "cias": [
       "Qatar Airways"
      ],
@@ -17,37 +17,38 @@
      "duracao_h": 32.9
     },
     {
-     "preco": 17895,
+     "preco": 19334,
      "cias": [
-      "JAL",
-      "LATAM"
+      "American",
+      "JAL"
      ],
-     "trajeto": "GRU > LAX > KIX",
-     "duracao_h": 31.2
+     "trajeto": "GRU > MIA > LAX > KIX",
+     "duracao_h": 31.5
     },
     {
-     "preco": 18468,
+     "preco": 19334,
      "cias": [
-      "Qatar Airways"
+      "American",
+      "JAL"
      ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 27.5
+     "trajeto": "GRU > MIA > LAX > KIX",
+     "duracao_h": 31.5
     }
    ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
   },
   {
-   "quando": "2027-01-01 10:59",
+   "quando": "2027-01-02 09:40",
    "rota": "Tóquio ida e volta",
    "ida": "2027-10-10",
-   "volta": "2027-11-01",
-   "dias": 22,
-   "menor_preco": 17583,
+   "volta": "2027-10-31",
+   "dias": 21,
+   "menor_preco": 18973,
    "top": [
     {
-     "preco": 17583,
+     "preco": 18973,
      "cias": [
       "Qatar Airways"
      ],
@@ -55,106 +56,29 @@
      "duracao_h": 25.4
     },
     {
-     "preco": 17596,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > SCL > JFK > HND",
-     "duracao_h": 37.7
-    },
-    {
-     "preco": 19281,
+     "preco": 18988,
      "cias": [
       "Qatar Airways"
      ],
      "trajeto": "GRU > DOH > NRT",
      "duracao_h": 28.4
+    },
+    {
+     "preco": 19319,
+     "cias": [
+      "American",
+      "JAL"
+     ],
+     "trajeto": "GRU > MIA > DFW > HND",
+     "duracao_h": 28.1
     }
    ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2027-01-01 19:56",
-   "rota": "Osaka→Tóquio",
-   "ida": "2027-10-12",
-   "volta": "2027-11-01",
-   "dias": 20,
-   "menor_preco": 16964,
-   "top": [
-    {
-     "preco": 16964,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > LAX > KIX",
-     "duracao_h": 31.2
-    },
-    {
-     "preco": 17287,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > KIX",
-     "duracao_h": 32.9
-    },
-    {
-     "preco": 19819,
-     "cias": [
-      "United"
-     ],
-     "trajeto": "GRU > IAH > SFO > KIX",
-     "duracao_h": 29.0
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
-   "status": "ok",
-   "alerta": false
-  },
-  {
-   "quando": "2027-01-01 19:56",
-   "rota": "Tóquio ida e volta",
-   "ida": "2027-10-12",
-   "volta": "2027-11-01",
-   "dias": 20,
-   "menor_preco": 17287,
-   "top": [
-    {
-     "preco": 17287,
-     "cias": [
-      "Qatar Airways"
-     ],
-     "trajeto": "GRU > DOH > HND",
-     "duracao_h": 34.0
-    },
-    {
-     "preco": 17596,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > SCL > JFK > HND",
-     "duracao_h": 36.2
-    },
-    {
-     "preco": 17596,
-     "cias": [
-      "JAL",
-      "LATAM"
-     ],
-     "trajeto": "GRU > LAX > HND",
-     "duracao_h": 29.8
-    }
-   ],
-   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEyagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTEtMDFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
    "status": "ok",
    "alerta": false
   }
  ],
  "alerta_min": null,
  "modo": "ida e volta",
- "cota_restante": 144
+ "cota_restante": 142
 }

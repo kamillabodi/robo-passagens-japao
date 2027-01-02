@@ -1,0 +1,84 @@
+{
+ "buscas": [
+  {
+   "quando": "2027-01-02 09:40",
+   "rota": "Osaka→Tóquio",
+   "ida": "2027-10-10",
+   "volta": "2027-10-31",
+   "dias": 21,
+   "menor_preco": 18973,
+   "top": [
+    {
+     "preco": 18973,
+     "cias": [
+      "Qatar Airways"
+     ],
+     "trajeto": "GRU > DOH > KIX",
+     "duracao_h": 32.9
+    },
+    {
+     "preco": 19334,
+     "cias": [
+      "American",
+      "JAL"
+     ],
+     "trajeto": "GRU > MIA > LAX > KIX",
+     "duracao_h": 31.5
+    },
+    {
+     "preco": 19334,
+     "cias": [
+      "American",
+      "JAL"
+     ],
+     "trajeto": "GRU > MIA > LAX > KIX",
+     "duracao_h": 31.5
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDS0lYGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAw&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  },
+  {
+   "quando": "2027-01-02 09:40",
+   "rota": "Tóquio ida e volta",
+   "ida": "2027-10-10",
+   "volta": "2027-10-31",
+   "dias": 21,
+   "menor_preco": 18973,
+   "top": [
+    {
+     "preco": 18973,
+     "cias": [
+      "Qatar Airways"
+     ],
+     "trajeto": "GRU > DOH > HND",
+     "duracao_h": 25.4
+    },
+    {
+     "preco": 18988,
+     "cias": [
+      "Qatar Airways"
+     ],
+     "trajeto": "GRU > DOH > NRT",
+     "duracao_h": 28.4
+    },
+    {
+     "preco": 19319,
+     "cias": [
+      "American",
+      "JAL"
+     ],
+     "trajeto": "GRU > MIA > DFW > HND",
+     "duracao_h": 28.1
+    }
+   ],
+   "link": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTEwLTEwagcIARIDR1JVcgcIARIDSE5EcgcIARIDTlJUGicSCjIwMjctMTAtMzFqBwgBEgNITkRqBwgBEgNOUlRyBwgBEgNHUlVAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+   "status": "ok",
+   "alerta": false
+  }
+ ],
+ "alerta_min": null,
+ "modo": "ida e volta",
+ "cota_restante": 142
+}
